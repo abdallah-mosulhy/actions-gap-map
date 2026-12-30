@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" role="img" aria-labelledby="title desc">
+<title id="title">Actions gap map</title>
+<desc id="desc">Actions gap map | 6 timed jobs | peak 3 | 0 skipped
+Start anchor: created
+Compared with the median of 1 earlier exports.
+
+Measure                        Now       Median        Change
+Through last job            6m 45s        5m 0s       +1m 45s
+Before first job               35s          20s          +15s
+Any job running             4m 48s       4m 25s          +23s
+Between jobs                1m 22s          15s        +1m 7s
+Last job to update          1m 20s           5s       +1m 15s
+Job time summed             7m 48s       7m 15s          +33s
+Parallel excess              3m 0s       2m 50s          +10s
+
+Longest internal gap: 1m 0s at +2m 15s.
+
+Last job to update is a metadata offset. No queue cause or billable time is inferred.</desc>
+<rect width="960" height="370" rx="18" fill="#11192c"/>
+<g font-family="ui-monospace,Consolas,monospace" fill="#f2f5fc">
+<text x="38" y="43" font-size="16" font-weight="bold" fill="#85a7ff">ACTIONS GAP MAP</text>
+<text x="922" y="43" text-anchor="end" font-size="15">6 jobs  /  peak 3 active</text>
+<text x="38" y="91" font-size="30" font-weight="bold">6m 45s through last job</text>
+<rect x="38.000" y="194.00" width="76.395" height="10.00" fill="#93acfe"><title>+0s to +35s | 0 active</title></rect>
+<rect x="114.395" y="167.67" width="43.654" height="36.33" fill="#4cddbf"><title>+35s to +55s | 1 active</title></rect>
+<rect x="158.049" y="149.33" width="98.222" height="54.67" fill="#4cddbf"><title>+55s to +1m 40s | 2 active</title></rect>
+<rect x="256.272" y="167.67" width="76.395" height="36.33" fill="#4cddbf"><title>+1m 40s to +2m 15s | 1 active</title></rect>
+<rect x="332.667" y="194.00" width="130.963" height="10.00" fill="#ffac75"><title>+2m 15s to +3m 15s | 0 active</title></rect>
+<rect x="463.630" y="149.33" width="98.222" height="54.67" fill="#4cddbf"><title>+3m 15s to +4m 0s | 2 active</title></rect>
+<rect x="561.852" y="131.00" width="65.481" height="73.00" fill="#4cddbf"><title>+4m 0s to +4m 30s | 3 active</title></rect>
+<rect x="627.333" y="149.33" width="65.481" height="54.67" fill="#4cddbf"><title>+4m 30s to +5m 0s | 2 active</title></rect>
+<rect x="692.815" y="167.67" width="43.654" height="36.33" fill="#4cddbf"><title>+5m 0s to +5m 20s | 1 active</title></rect>
+<rect x="736.469" y="194.00" width="48.020" height="10.00" fill="#ffac75"><title>+5m 20s to +5m 42s | 0 active</title></rect>
+<rect x="784.489" y="167.67" width="137.511" height="36.33" fill="#4cddbf"><title>+5m 42s to +6m 45s | 1 active</title></rect>
+<text x="38" y="248" font-size="16" fill="#93acfe">Before first</text>
+<text x="38" y="280" font-size="23" font-weight="bold">35s</text>
+<text x="262" y="248" font-size="16" fill="#4cddbf">Jobs active</text>
+<text x="262" y="280" font-size="23" font-weight="bold">4m 48s</text>
+<text x="486" y="248" font-size="16" fill="#ffac75">Between jobs</text>
+<text x="486" y="280" font-size="23" font-weight="bold">1m 22s</text>
+<text x="710" y="248" font-size="16" fill="#c7cadc">To last update*</text>
+<text x="710" y="280" font-size="23" font-weight="bold">1m 20s</text>
+<path d="M38 307H922" stroke="#37405b"/>
+<text x="38" y="340" font-size="14" fill="#b6c1dc">Start: created    /    Height: active jobs    /    *Metadata offset outside the chart</text>
+</g></svg>

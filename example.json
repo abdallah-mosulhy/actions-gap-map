@@ -1,0 +1,51 @@
+{
+  "createdAt": "2026-06-20T10:00:00Z",
+  "startedAt": "2026-06-20T10:00:01Z",
+  "updatedAt": "2026-06-20T10:08:05Z",
+  "status": "completed",
+  "attempt": 1,
+  "jobs": [
+    {
+      "name": "Build",
+      "startedAt": "2026-06-20T10:00:35Z",
+      "completedAt": "2026-06-20T10:02:15Z",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Check types",
+      "startedAt": "2026-06-20T10:00:55Z",
+      "completedAt": "2026-06-20T10:01:40Z",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Linux tests",
+      "startedAt": "2026-06-20T10:03:15Z",
+      "completedAt": "2026-06-20T10:05:20Z",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Windows tests",
+      "startedAt": "2026-06-20T10:03:15Z",
+      "completedAt": "2026-06-20T10:04:30Z",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "macOS tests",
+      "startedAt": "2026-06-20T10:04:00Z",
+      "completedAt": "2026-06-20T10:05:00Z",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Package",
+      "startedAt": "2026-06-20T10:05:42Z",
+      "completedAt": "2026-06-20T10:06:45Z",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ]
+}
