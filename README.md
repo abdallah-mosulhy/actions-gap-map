@@ -1,8 +1,17 @@
-# Actions Gap Map
+# Actions Gap Map · GitHub Actions timeline analysis
 
 **The workflow took 13 minutes. The jobs ran for 6. Where did the rest go?** Turn a GitHub Actions JSON export into a timeline of time before, during and between jobs. Compare with earlier runs and keep the final metadata update separate.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#actions-gap-map) · [Downloads](https://github.com/abdallah-mosulhy/actions-gap-map/releases/latest) · No sign-in
+
+[![13 min workflow → Map active job time → 6 min in jobs](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#actions-gap-map)
+
+<details>
+<summary>View the original still image</summary>
+
 ![Six example jobs with two gaps, a peak of three active jobs and a separate update offset](example.svg)
+
+</details>
 
 Single Python file · No dependencies · No log downloads · [العربية](README_AR.md)
 
@@ -64,3 +73,8 @@ When the leading time is known, **before first + any job running + between jobs 
 Run `python -m unittest -v`. Tests include a randomized comparison against a discrete clock, time zone offsets, missing data, reruns, filtering of identifiers and SVG validation. Both example files are synthetic. Use synthetic examples in issues.
 
 [MIT License](LICENSE)
+
+## Related tools
+
+- [Pathsolo](https://github.com/abdallah-mosulhy/pathsolo) — Find files that would stop triggering CI on their own.
+- [Shard Replay](https://github.com/abdallah-mosulhy/shard-replay) — Compare parallel test schedules on saved Playwright runs.
